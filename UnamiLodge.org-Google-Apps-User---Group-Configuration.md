@@ -45,6 +45,7 @@ The versatility of groups means that configuration must be set up in a fairly sp
 - Manage Users
 - Access Settings
 - Aliases
+
 We will first configure "Access Settings."
 
 4) Select "Access Settings" and navigate to Information -> Advanced: 
